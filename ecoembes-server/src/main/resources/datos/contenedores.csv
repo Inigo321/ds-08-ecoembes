@@ -1,0 +1,5 @@
+# id;direccion;codigoPostal;capacidad;envases de los ultimos dias (del mas antiguo a hoy, separados por comas)
+C-001;Avenida de las Universidades 24, Bilbao;48007;1000;300,450,600,720,850
+C-002;Calle Lehendakari Aguirre 3, Bilbao;48014;800;100,160,210,260,300
+C-003;Calle Ribera de Deusto 50, Bilbao;48014;1200;900,1000,1100,1150,1200
+C-004;Gran Vía 1, Bilbao;48001;1000;200,350,500,650,700
